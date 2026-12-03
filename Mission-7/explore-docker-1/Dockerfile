@@ -19,5 +19,5 @@ COPY . .
 #eta kono kichu kore na just developer ke bujaitechi amader website ta 5000 chole
 EXPOSE 5000
 
-# npm i and inde.js ja ja command take segola ekane run korbe and eta run hole ekto application kaj complete hower por
-CMD [ "npm", "index.js" ]
+# node and inde.js ja ja command take segola ekane run korbe and eta run hole ekto application kaj complete hower por
+CMD [ "node", "index.js" ]
