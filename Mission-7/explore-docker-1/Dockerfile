@@ -1,16 +1,8 @@
-# This is image file 
-FROM  node:20-alpine
-# define where make a docker file
-WORKDIR /user/src/app
-# Copy Package.json file
-COPY package.json package-lock.json * ./
+# node:20-alpine means apline jinish ta holo linux er ekti distribution and tar vitor node 20 install taktese
+FROM node:20-alpine
+# npm i and code run and command run and file run and website sobkichu ekane run hobe
+WORKDIR /app
 
-# npm install
-RUN npm install --production
+#setup environment ekane amra container ke bole ditechi eta amr production environment
+ENV NODE_ENV=production
 
-# Sob code copy kore workdir directory te rakbe
-COPY . .
-
-# Run project in 5000
-EXPOSE 5000
-CMD [ "node", "index.js" ]
